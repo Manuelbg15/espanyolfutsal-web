@@ -121,7 +121,7 @@ const storeHref = STORE_URL || `/${lang}/formcontacte`;
             <a href={`/${lang}/campus-esportius`} class="text-gray-300 hover:text-white transition-colors">Campus i Tecnificacions</a>
           </li>
           <li>
-            <a href={storeHref} class="text-gray-300 hover:text-white transition-colors">{t("footer.act.store")}</a>
+            <a href={storeHref} target={STORE_URL ? "_blank" : undefined} rel={STORE_URL ? "noopener noreferrer" : undefined} class="text-gray-300 hover:text-white transition-colors">{t("footer.act.store")}</a>
           </li>
           <li class="pt-2">
             <a
