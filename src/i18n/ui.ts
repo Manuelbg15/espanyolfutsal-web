@@ -84,8 +84,8 @@ export const ui = {
     'home.intro.title': 'BENVINGUTS A L\'ESPANYOL FUTSAL',
     'home.intro.desc': 'El projecte de futbol sala de l\'Espanyol neix dins de les Seccions Esportives Espanyol amb l\'objectiu de recuperar i desenvolupar la disciplina vinculada al sentiment perico. T\'esperem a la pista!',
 
-    'home.cup.title': 'FERRAO FUTSAL CUP 2027',
-    'home.cup.desc': "No és només un torneig, és l'experiència esportiva definitiva en una de les ciutats més vibrants del món. Tres dies de competició, convivència i creixement per a equips masculins i femenins Infantils (2014–2015).",
+    'home.cup.title': 'FERRÃO FUTSAL CUP 2027',
+    'home.cup.desc': "Més que un torneig, una experiència de futbol sala. Torneig internacional de futbol sala base a L'Hospitalet (Barcelona), del 4 al 6 de juny de 2027: tres dies de competició, convivència i creixement per a equips mixtos i femenins en cinc categories, de Benjamí a Juvenil.",
     'home.cup.cta': 'TOTA LA INFORMACIÓ I INSCRIPCIONS',
     'home.sections.title': 'ACTIVITATS I SECCIONS',
     'home.sections.subtitle': 'Coneix tota la nostra oferta esportiva i formativa',
@@ -382,8 +382,8 @@ export const ui = {
     'home.intro.title': 'BIENVENIDOS AL ESPANYOL FUTSAL',
     'home.intro.desc': 'El proyecto de fútbol sala del Espanyol nace dentro de las Seccions Esportives Espanyol con el objetivo de recuperar y desarrollar la disciplina vinculada al sentimiento perico. ¡Te esperamos en la pista!',
 
-    'home.cup.title': 'FERRAO FUTSAL CUP 2027',
-    'home.cup.desc': 'No es solo un torneo, es la experiencia deportiva definitiva en una de las ciudades más vibrantes del mundo. Tres días de competición, convivencia y crecimiento para equipos masculinos y femeninos Infantiles (2014–2015).',
+    'home.cup.title': 'FERRÃO FUTSAL CUP 2027',
+    'home.cup.desc': "Más que un torneo, una experiencia de fútbol sala. Torneo internacional de fútbol sala base en L'Hospitalet (Barcelona), del 4 al 6 de junio de 2027: tres días de competición, convivencia y crecimiento para equipos mixtos y femeninos en cinco categorías, de Benjamín a Juvenil.",
     'home.cup.cta': 'TODA LA INFORMACIÓN E INSCRIPCIONES',
     'home.sections.title': 'ACTIVIDADES Y SECCIONES',
     'home.sections.subtitle': 'Conoce toda nuestra oferta deportiva y formativa',
