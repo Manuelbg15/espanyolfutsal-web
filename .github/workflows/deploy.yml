@@ -18,6 +18,8 @@ jobs:
   web-deploy:
     name: 🎉 Deploy
     runs-on: ubuntu-latest
+    # Si alguna cosa es penja, que falli en lloc de bloquejar els desplegaments següents
+    timeout-minutes: 20
     steps:
       - name: 🚚 Get latest code
         uses: actions/checkout@v4
@@ -37,6 +39,7 @@ jobs:
           CMS_API_KEY: ${{ secrets.CMS_API_KEY }}
 
       - name: 📂 Sync files (LFTP)
+        timeout-minutes: 10
         env:
           FTP_SERVER: ${{ secrets.FTP_SERVER }}
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
@@ -62,6 +65,9 @@ jobs:
           # excepte la configuració de PHP de Plesk i la validació del certificat SSL.
           lftp -u "$USERNAME" --env-password "$SERVER" -e "
             set ftp:ssl-allow yes;
+            set net:timeout 30;
+            set net:max-retries 3;
+            set net:reconnect-interval-base 5;
             set ssl:verify-certificate no;
             mirror -R -v --parallel=2 --delete \
               --exclude-glob .user.ini \
